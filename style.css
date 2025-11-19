@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+.mensagem {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.erro {
+    color: red;
+}
+
+.sucesso {
+    color: green;
+}
+
+table {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #f0f0f0;
+}
+
+button {
+    margin: 0 2px;
+    cursor: pointer;
+}

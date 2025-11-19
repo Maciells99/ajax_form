@@ -1,0 +1,19 @@
+{
+  "usuarios": [
+    {
+      "id": "e0b0",
+      "nome": "Rita",
+      "email": "biconst@construpiso.org"
+    },
+    {
+      "id": "0086",
+      "nome": "Maciel",
+      "email": "maciel.lima.souza02@aluno.ifce.edu.br"
+    },
+    {
+      "id": "fc4e",
+      "nome": "MACIEL",
+      "email": "maciel.lima.souza02@aluno.ifce.edu.br"
+    }
+  ]
+}
